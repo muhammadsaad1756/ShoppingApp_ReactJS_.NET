@@ -25,3 +25,5 @@ mono_crash.*
 
 ## Other unnecessary files
 *.log
+config.bat
+node_modules
